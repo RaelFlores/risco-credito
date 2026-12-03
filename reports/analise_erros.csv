@@ -1,0 +1,53 @@
+saldo_conta,duracao_meses,historico_credito,finalidade,valor_credito,poupanca,tempo_emprego,taxa_prestacao,estado_civil_sexo,outros_devedores,tempo_residencia,propriedade,idade,outros_planos,moradia,creditos_existentes,ocupacao,dependentes,telefone,trabalhador_estrangeiro,real,prob_mau,previsto
+< 0 DM,24,atrasos no passado,rádio/TV,1024,< 100 DM,< 1 ano,4,homem casado/viúvo,nenhum,4,imóvel,48,lojas,própria,1,qualificado / servidor,1,não,sim,1,0.481,0
+0 a 200 DM,27,conta crítica / créditos em outros bancos,rádio/TV,2520,500 a 1000 DM,1 a 4 anos,4,homem solteiro,nenhum,2,poupança/seguro de vida,23,nenhum,própria,2,não qualificado (residente),1,não,sim,1,0.2801,0
+< 0 DM,12,conta crítica / créditos em outros bancos,carro novo,4843,< 100 DM,>= 7 anos,3,homem solteiro,co-solicitante,4,poupança/seguro de vida,43,nenhum,aluguel,2,qualificado / servidor,1,sim,sim,1,0.3652,0
+sem conta corrente,27,créditos em dia,carro novo,2570,< 100 DM,1 a 4 anos,3,mulher div./sep./casada,nenhum,3,imóvel,21,nenhum,aluguel,1,qualificado / servidor,1,não,sim,1,0.2675,0
+< 0 DM,18,conta crítica / créditos em outros bancos,móveis,2124,< 100 DM,1 a 4 anos,4,mulher div./sep./casada,nenhum,4,imóvel,24,nenhum,aluguel,2,qualificado / servidor,1,não,sim,1,0.406,0
+sem conta corrente,12,conta crítica / créditos em outros bancos,negócios,2292,< 100 DM,desempregado,4,homem solteiro,nenhum,2,carro ou outro,42,lojas,própria,2,gestão / autônomo / altamente qualificado,1,sim,sim,1,0.1722,0
+< 0 DM,24,créditos em dia,rádio/TV,2384,< 100 DM,>= 7 anos,4,homem solteiro,nenhum,4,imóvel,64,banco,aluguel,1,não qualificado (residente),1,não,sim,0,0.5187,1
+< 0 DM,36,créditos em dia,outros,15857,< 100 DM,desempregado,2,homem divorciado/separado,co-solicitante,3,carro ou outro,43,nenhum,própria,1,gestão / autônomo / altamente qualificado,1,não,sim,0,0.5775,1
+< 0 DM,15,créditos em dia,carro novo,3959,< 100 DM,1 a 4 anos,3,mulher div./sep./casada,nenhum,2,poupança/seguro de vida,29,nenhum,própria,1,qualificado / servidor,1,sim,sim,1,0.4186,0
+0 a 200 DM,48,créditos em dia,rádio/TV,3060,< 100 DM,4 a 7 anos,4,homem solteiro,nenhum,4,imóvel,28,nenhum,própria,2,qualificado / servidor,1,não,sim,1,0.3349,0
+0 a 200 DM,30,sem créditos / todos pagos,negócios,4280,100 a 500 DM,1 a 4 anos,4,mulher div./sep./casada,nenhum,4,carro ou outro,26,nenhum,aluguel,2,não qualificado (residente),1,não,sim,1,0.4526,0
+0 a 200 DM,12,créditos em dia,rádio/TV,1484,desconhecida / sem poupança,1 a 4 anos,2,homem casado/viúvo,nenhum,1,imóvel,25,nenhum,própria,1,qualificado / servidor,1,sim,sim,1,0.2049,0
+0 a 200 DM,48,créditos em dia,rádio/TV,5951,< 100 DM,1 a 4 anos,2,mulher div./sep./casada,nenhum,2,imóvel,22,nenhum,própria,1,qualificado / servidor,1,não,sim,1,0.3729,0
+< 0 DM,18,créditos em dia,carro usado,7511,desconhecida / sem poupança,>= 7 anos,1,homem solteiro,nenhum,4,poupança/seguro de vida,51,nenhum,gratuita,1,qualificado / servidor,2,sim,sim,1,0.2974,0
+0 a 200 DM,18,atrasos no passado,móveis,4297,< 100 DM,>= 7 anos,4,homem divorciado/separado,nenhum,3,desconhecida / nenhuma,40,nenhum,própria,1,gestão / autônomo / altamente qualificado,1,sim,sim,1,0.4366,0
+< 0 DM,36,créditos em dia,móveis,5179,< 100 DM,4 a 7 anos,4,homem solteiro,nenhum,2,poupança/seguro de vida,29,nenhum,própria,1,qualificado / servidor,1,não,sim,1,0.4933,0
+>= 200 DM,9,créditos em dia,rádio/TV,745,< 100 DM,1 a 4 anos,3,mulher div./sep./casada,nenhum,2,imóvel,28,nenhum,própria,1,não qualificado (residente),1,não,sim,1,0.2239,0
+0 a 200 DM,24,créditos em dia,outros,11328,< 100 DM,1 a 4 anos,2,homem solteiro,co-solicitante,3,carro ou outro,29,banco,própria,2,gestão / autônomo / altamente qualificado,1,sim,sim,1,0.494,0
+sem conta corrente,12,créditos em dia,carro novo,1386,500 a 1000 DM,1 a 4 anos,2,mulher div./sep./casada,nenhum,2,poupança/seguro de vida,26,nenhum,própria,1,qualificado / servidor,1,não,sim,1,0.1447,0
+0 a 200 DM,36,créditos em dia,rádio/TV,4795,< 100 DM,< 1 ano,4,mulher div./sep./casada,nenhum,1,desconhecida / nenhuma,30,nenhum,própria,1,gestão / autônomo / altamente qualificado,1,sim,sim,0,0.5149,1
+0 a 200 DM,6,créditos em dia,carro novo,14555,desconhecida / sem poupança,desempregado,1,homem solteiro,nenhum,2,poupança/seguro de vida,23,nenhum,própria,1,desempregado/não qualificado (não residente),1,sim,sim,1,0.3954,0
+0 a 200 DM,9,créditos em dia,rádio/TV,1670,< 100 DM,< 1 ano,4,mulher div./sep./casada,nenhum,2,carro ou outro,22,nenhum,própria,1,qualificado / servidor,1,sim,sim,1,0.3639,0
+sem conta corrente,9,créditos em dia,rádio/TV,1478,< 100 DM,4 a 7 anos,4,homem solteiro,nenhum,2,carro ou outro,22,nenhum,própria,1,qualificado / servidor,1,não,sim,1,0.1495,0
+< 0 DM,24,créditos em dia,rádio/TV,1823,< 100 DM,desempregado,4,homem solteiro,nenhum,2,carro ou outro,30,lojas,própria,1,gestão / autônomo / altamente qualificado,2,não,sim,1,0.4821,0
+0 a 200 DM,36,atrasos no passado,carro novo,8086,100 a 500 DM,>= 7 anos,2,homem solteiro,nenhum,4,carro ou outro,42,nenhum,própria,4,gestão / autônomo / altamente qualificado,1,sim,sim,1,0.328,0
+< 0 DM,12,todos pagos neste banco,rádio/TV,626,< 100 DM,1 a 4 anos,4,mulher div./sep./casada,nenhum,4,imóvel,24,banco,própria,1,não qualificado (residente),1,não,sim,1,0.4093,0
+0 a 200 DM,60,créditos em dia,educação,6288,< 100 DM,1 a 4 anos,4,homem solteiro,nenhum,4,desconhecida / nenhuma,42,nenhum,gratuita,1,qualificado / servidor,1,não,sim,1,0.4613,0
+< 0 DM,15,créditos em dia,eletrodomésticos,1275,desconhecida / sem poupança,1 a 4 anos,4,mulher div./sep./casada,nenhum,2,carro ou outro,24,nenhum,aluguel,1,qualificado / servidor,1,não,sim,1,0.436,0
+0 a 200 DM,8,créditos em dia,móveis,1237,< 100 DM,1 a 4 anos,3,mulher div./sep./casada,nenhum,4,imóvel,24,nenhum,própria,1,qualificado / servidor,1,não,sim,1,0.2752,0
+0 a 200 DM,27,créditos em dia,negócios,3915,< 100 DM,1 a 4 anos,4,homem solteiro,nenhum,2,carro ou outro,36,nenhum,própria,1,qualificado / servidor,2,sim,sim,1,0.3491,0
+sem conta corrente,18,conta crítica / créditos em outros bancos,carro novo,2775,< 100 DM,4 a 7 anos,2,homem solteiro,nenhum,2,poupança/seguro de vida,31,banco,própria,2,qualificado / servidor,1,não,sim,1,0.2509,0
+sem conta corrente,48,conta crítica / créditos em outros bancos,carro novo,10127,500 a 1000 DM,1 a 4 anos,2,homem solteiro,nenhum,2,desconhecida / nenhuma,44,banco,gratuita,1,qualificado / servidor,1,não,sim,1,0.3502,0
+sem conta corrente,24,créditos em dia,negócios,4591,>= 1000 DM,1 a 4 anos,2,homem solteiro,nenhum,3,poupança/seguro de vida,54,nenhum,própria,3,gestão / autônomo / altamente qualificado,1,sim,sim,1,0.1569,0
+< 0 DM,12,sem créditos / todos pagos,reformas,1108,< 100 DM,4 a 7 anos,4,homem solteiro,nenhum,3,imóvel,28,nenhum,própria,2,qualificado / servidor,1,não,sim,1,0.4134,0
+0 a 200 DM,45,créditos em dia,rádio/TV,3031,100 a 500 DM,1 a 4 anos,4,homem solteiro,fiador,4,poupança/seguro de vida,21,nenhum,aluguel,1,qualificado / servidor,1,não,sim,1,0.3416,0
+< 0 DM,12,conta crítica / créditos em outros bancos,carro novo,3499,< 100 DM,1 a 4 anos,3,mulher div./sep./casada,co-solicitante,2,imóvel,29,nenhum,própria,2,qualificado / servidor,1,não,sim,1,0.2781,0
+< 0 DM,12,todos pagos neste banco,rádio/TV,2149,< 100 DM,1 a 4 anos,4,homem divorciado/separado,nenhum,1,desconhecida / nenhuma,29,nenhum,gratuita,1,qualificado / servidor,1,não,sim,1,0.4973,0
+< 0 DM,24,todos pagos neste banco,outros,1358,desconhecida / sem poupança,>= 7 anos,4,homem solteiro,nenhum,3,carro ou outro,40,lojas,própria,1,gestão / autônomo / altamente qualificado,1,sim,sim,1,0.3733,0
+< 0 DM,18,créditos em dia,carro novo,976,< 100 DM,< 1 ano,1,mulher div./sep./casada,nenhum,2,carro ou outro,23,nenhum,própria,1,não qualificado (residente),1,não,sim,1,0.4864,0
+sem conta corrente,36,créditos em dia,móveis,10974,< 100 DM,desempregado,4,mulher div./sep./casada,nenhum,2,carro ou outro,26,nenhum,própria,2,gestão / autônomo / altamente qualificado,1,sim,sim,1,0.3947,0
+< 0 DM,12,créditos em dia,carro novo,759,< 100 DM,4 a 7 anos,4,homem solteiro,nenhum,2,imóvel,26,nenhum,própria,1,qualificado / servidor,1,não,sim,1,0.3865,0
+0 a 200 DM,6,atrasos no passado,carro novo,1209,< 100 DM,desempregado,4,homem solteiro,nenhum,4,poupança/seguro de vida,47,nenhum,própria,1,gestão / autônomo / altamente qualificado,1,sim,sim,1,0.3399,0
+< 0 DM,24,conta crítica / créditos em outros bancos,carro novo,1199,< 100 DM,>= 7 anos,4,homem solteiro,nenhum,4,carro ou outro,60,nenhum,própria,2,não qualificado (residente),1,não,sim,1,0.3568,0
+< 0 DM,12,sem créditos / todos pagos,rádio/TV,6199,< 100 DM,1 a 4 anos,4,homem solteiro,nenhum,2,poupança/seguro de vida,28,nenhum,aluguel,2,qualificado / servidor,1,sim,sim,1,0.4558,0
+< 0 DM,21,todos pagos neste banco,carro novo,1647,desconhecida / sem poupança,1 a 4 anos,4,homem solteiro,nenhum,2,poupança/seguro de vida,40,nenhum,própria,2,não qualificado (residente),2,não,sim,1,0.368,0
+0 a 200 DM,36,créditos em dia,carro novo,12389,desconhecida / sem poupança,1 a 4 anos,1,homem solteiro,nenhum,4,desconhecida / nenhuma,37,nenhum,gratuita,1,qualificado / servidor,1,sim,sim,1,0.3937,0
+0 a 200 DM,48,atrasos no passado,educação,6224,< 100 DM,>= 7 anos,4,homem solteiro,nenhum,4,desconhecida / nenhuma,50,nenhum,gratuita,1,qualificado / servidor,1,não,sim,1,0.4653,0
+< 0 DM,24,créditos em dia,móveis,3149,< 100 DM,< 1 ano,4,homem solteiro,nenhum,1,desconhecida / nenhuma,22,banco,gratuita,1,qualificado / servidor,1,não,sim,0,0.5455,1
+< 0 DM,6,créditos em dia,carro novo,14896,< 100 DM,>= 7 anos,1,homem solteiro,nenhum,4,desconhecida / nenhuma,68,banco,própria,1,gestão / autônomo / altamente qualificado,1,sim,sim,1,0.4781,0
+0 a 200 DM,72,créditos em dia,rádio/TV,5595,100 a 500 DM,1 a 4 anos,2,homem casado/viúvo,nenhum,2,carro ou outro,24,nenhum,própria,1,qualificado / servidor,1,não,sim,1,0.3679,0
+0 a 200 DM,24,créditos em dia,carro novo,1246,< 100 DM,< 1 ano,4,homem solteiro,nenhum,2,imóvel,23,lojas,própria,1,não qualificado (residente),1,não,sim,1,0.426,0
+< 0 DM,30,créditos em dia,móveis,6350,desconhecida / sem poupança,>= 7 anos,4,homem solteiro,nenhum,4,poupança/seguro de vida,31,nenhum,própria,1,qualificado / servidor,1,não,sim,1,0.4011,0

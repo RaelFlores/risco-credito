@@ -1,0 +1,6 @@
+saldo_conta,duracao_meses,historico_credito,finalidade,valor_credito,poupanca,tempo_emprego,taxa_prestacao,estado_civil_sexo,outros_devedores,tempo_residencia,propriedade,idade,outros_planos,moradia,creditos_existentes,ocupacao,dependentes,telefone,trabalhador_estrangeiro
+0 a 200 DM,18,créditos em dia,negócios,1913,>= 1000 DM,< 1 ano,3,homem casado/viúvo,nenhum,3,imóvel,36,banco,própria,1,qualificado / servidor,1,sim,sim
+0 a 200 DM,12,conta crítica / créditos em outros bancos,carro usado,1860,< 100 DM,desempregado,4,homem solteiro,nenhum,2,carro ou outro,34,nenhum,própria,2,gestão / autônomo / altamente qualificado,1,sim,sim
+< 0 DM,24,atrasos no passado,rádio/TV,1024,< 100 DM,< 1 ano,4,homem casado/viúvo,nenhum,4,imóvel,48,lojas,própria,1,qualificado / servidor,1,não,sim
+< 0 DM,18,sem créditos / todos pagos,negócios,3104,< 100 DM,4 a 7 anos,3,homem solteiro,nenhum,1,poupança/seguro de vida,31,banco,própria,1,qualificado / servidor,1,sim,sim
+0 a 200 DM,27,conta crítica / créditos em outros bancos,rádio/TV,2520,500 a 1000 DM,1 a 4 anos,4,homem solteiro,nenhum,2,poupança/seguro de vida,23,nenhum,própria,2,não qualificado (residente),1,não,sim
